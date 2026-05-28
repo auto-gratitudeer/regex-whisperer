@@ -1,0 +1,10 @@
+Pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$
+
+Test strings:
+  user@example.com          -> matches
+  test.name+tag@domain.co   -> matches
+  123@host.org              -> matches
+  @missing.com              -> no match (no local part)
+  user@                     -> no match (no domain)
+  user@.com                 -> no match (domain starts with dot)
+  user@@domain.com          -> no match (double @)

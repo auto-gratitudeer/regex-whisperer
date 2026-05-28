@@ -1,0 +1,9 @@
+Pattern: https?:\/\/(www\.)?[-a-zA-Z0-9@:%._\+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b([-a-zA-Z0-9()@:%_\+.~#?&//=]*)
+
+Test strings:
+  https://www.example.com                   -> matches
+  http://localhost:3000/api/v1              -> matches
+  https://example.com/path?query=1&foo=bar  -> matches
+  ftp://files.example.com                   -> no match (ftp not http)
+  example.com                               -> no match (no protocol)
+  https://                                   -> no match (no domain)
